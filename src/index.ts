@@ -28,7 +28,7 @@ app.use("/api/borrowers", borrowerRoutes);
 
 AppDataSource.initialize()
   .then(() => {
-    console.log("Data Source has been initialized.");
+    console.log("Data Source has been initialize.");
     app.listen(PORT, () => {
       console.log(`Server started on http://localhost:${PORT}`);
     });
